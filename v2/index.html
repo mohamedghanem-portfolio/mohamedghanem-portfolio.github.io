@@ -43,7 +43,10 @@ nav ul{display:flex;gap:clamp(14px,2.4vw,34px);list-style:none}
 nav ul a{font:500 11px var(--body);letter-spacing:.22em;text-transform:uppercase;color:var(--ink);position:relative;padding:4px 0}
 nav ul a::after{content:'';position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--lime);transition:width .3s}
 nav ul a:hover::after{width:100%}
-@media (max-width:640px){nav ul{display:none}}
+@media (max-width:640px){nav ul{display:none}
+.hero .kicker{letter-spacing:.24em}
+}
+@media (max-height:760px){.hero .meta{display:none}}
 
 /* ---------- hero ---------- */
 .hero{position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:0 clamp(20px,4vw,56px);overflow:hidden}
@@ -52,7 +55,7 @@ nav ul a:hover::after{width:100%}
 .hero .kicker{font:500 11px var(--body);letter-spacing:.42em;color:var(--lime);text-transform:uppercase;margin-bottom:26px;display:flex;align-items:center;gap:14px}
 .hero .kicker::before{content:'';width:42px;height:1px;background:var(--lime)}
 .h-line{overflow:hidden}
-.h-line span{display:block;font:900 clamp(52px,11.5vw,164px)/0.95 var(--disp);text-transform:uppercase;letter-spacing:-.01em;will-change:transform}
+.h-line span{display:block;font:900 clamp(34px,9.5vw,164px)/0.95 var(--disp);text-transform:uppercase;letter-spacing:-.01em;will-change:transform}
 .h-line .stroke{color:transparent;-webkit-text-stroke:1.5px var(--ink)}
 .h-line .fill-x{color:var(--lime)}
 .hero .sub{margin-top:34px;max-width:520px;color:var(--dim);font:300 clamp(15px,1.35vw,18px)/1.65 var(--body)}
