@@ -168,7 +168,7 @@ html{background:#a8d2f5}
 <nav class="nav"><b>MG</b><a href="#s-numbers">Numbers</a><a href="#s-tools">Tools</a><a href="#s-work">Work</a><a href="#s-xp">Track</a><a class="cta" href="#s-contact">Contact</a></nav>
 <div class="read" id="read"><span id="rname"><b>01</b> / 08 · Intro</span><i id="rbar"></i></div>
 
-<section class="scene hero" id="s-hero" style="height:210vh" data-bg="#a8d2f5" data-theme="l" data-photo="w9" data-pa=".36" data-cl="1" data-pl="1" data-shape="0" data-name="Intro">
+<section class="scene hero" id="s-hero" style="height:210vh" data-bg="#a8d2f5" data-theme="l" data-photo="w9" data-pa=".2" data-cl="1" data-pl="1" data-shape="0" data-name="Intro">
  <div class="stage">
   <div class="kick" data-in="-1" data-out=".8">Dubai, UAE · Senior Executive, Studio Retouching</div>
   <h1 class="hname" id="hname"><span><em class="o">Mohamed</em></span><span><em>Ghanem</em></span></h1>
@@ -178,7 +178,7 @@ html{background:#a8d2f5}
  </div>
 </section>
 
-<section class="scene" id="s-about" style="height:400vh" data-bg="#f4efe6" data-theme="l" data-photo="w5" data-pa=".2" data-cl="0.55" data-pl="0" data-shape="1" data-name="Profile">
+<section class="scene" id="s-about" style="height:400vh" data-bg="#f4efe6" data-theme="l" data-photo="w5" data-pa=".13" data-cl="0.55" data-pl="0" data-shape="1" data-name="Profile">
  <div class="stage">
   <div class="kick">02 / Profile</div>
   <p class="fill" id="fill">Senior retouching specialist who <b>builds the tools his team runs on</b>. High-end craft. AI output corrected to source fidelity. A supplier quality gate over 10,600+ SKUs. A cutout model, a batch downloader and Photoshop scripts in daily production.</p>
@@ -186,7 +186,7 @@ html{background:#a8d2f5}
  </div>
 </section>
 
-<section class="scene" id="s-numbers" style="height:320vh" data-bg="#14295a" data-theme="d" data-photo="w3" data-pa=".22" data-cl="0.35" data-pl="0.5" data-shape="2" data-name="Numbers">
+<section class="scene" id="s-numbers" style="height:320vh" data-bg="#14295a" data-theme="d" data-photo="w3" data-pa=".15" data-cl="0.35" data-pl="0.5" data-shape="2" data-name="Numbers">
  <div class="stage">
   <div class="kick" data-in="0">03 / Annual output · verified 2025/26 base</div>
   <div class="big" id="bigc" data-in="0">~0<small>outputs per year</small></div>
@@ -231,7 +231,7 @@ html{background:#a8d2f5}
  </div>
 </section>
 
-<section class="scene free" id="s-xp"  data-bg="#dcebf8" data-theme="l" data-photo="w10" data-pa=".2" data-cl="0.8" data-pl="0.4" data-shape="2" data-name="Track">
+<section class="scene free" id="s-xp"  data-bg="#dcebf8" data-theme="l" data-photo="w10" data-pa=".13" data-cl="0.8" data-pl="0.4" data-shape="2" data-name="Track">
  <div class="stage">
   <div class="kick">07 / The track</div>
   <h2 class="t">Fifteen <span class="o">plus</span> years</h2>
@@ -243,7 +243,7 @@ html{background:#a8d2f5}
  </div>
 </section>
 
-<section class="scene contact" id="s-contact" style="height:170vh" data-bg="#f2a65a" data-theme="l" data-photo="w2" data-pa=".28" data-cl="0.7" data-pl="1" data-shape="0" data-name="Contact">
+<section class="scene contact" id="s-contact" style="height:170vh" data-bg="#f2a65a" data-theme="l" data-photo="w2" data-pa=".2" data-cl="0.7" data-pl="1" data-shape="0" data-name="Contact">
  <div class="stage">
   <div class="foot">© 2026–2027 MOHAMED GHANEM · DUBAI</div>
   <div class="kick" style="justify-content:center" data-in="0">08 / Contact</div>
@@ -277,7 +277,7 @@ onFrame(function(){
   root.setProperty('--card',rgba(mix(ta.card,tb.card,t)));root.setProperty('--line',rgba(mix(ta.line,tb.line,t)));
   for(var id in phEl){var w=0;if(a.dataset.photo===id)w+=(1-t)*+a.dataset.pa;if(b!==a&&b.dataset.photo===id)w+=t*+b.dataset.pa;phEl[id].style.opacity=MOBILE?w*.7:w}
   var cl=lerp(+a.dataset.cl,+b.dataset.cl,t),pl=lerp(+a.dataset.pl,+b.dataset.pl,t),dark=lerp(a.dataset.theme==='d'?1:0,b.dataset.theme==='d'?1:0,t);
-  fxClouds.forEach(function(c,n){c.style.opacity=cl*(dark>.5?.5:1);c.style.transform='translate3d(0,'+(-scrollY*(.02+n*.012))+'px,0)'});
+  fxClouds.forEach(function(c,n){c.style.opacity=cl*(dark>.5?.26:.72);c.style.transform='translate3d(0,'+(-scrollY*(.02+n*.012))+'px,0)'});
   planeEl.style.opacity=pl;
   var idx=(t>.5&&b!==a)?i+1:i; if(window._lastIdx!==idx){window._lastIdx=idx; $('rname').innerHTML='<b>'+('0'+(idx+1)).slice(-2)+'</b> / 08 · '+S[idx].dataset.name;}
   $('rbar').style.setProperty('--w',(CORE.tot*100)+'%');
