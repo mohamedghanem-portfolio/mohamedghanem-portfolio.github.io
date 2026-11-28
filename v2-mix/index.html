@@ -129,7 +129,7 @@ html{background:#a8d2f5}
 @keyframes kb2{from{transform:scale(1.08) translate3d(0,2%,0)}to{transform:scale(1.22) translate3d(2%,-2%,0)}}
 .cloud{position:absolute;left:0;opacity:0;will-change:transform}.cloud svg{display:block;width:100%;height:auto}.cloud svg g{fill:#fff}
 .cloud:not(.p){animation:drift linear infinite}
-.c1{top:10%;width:26vw;animation-duration:150s;animation-delay:-40s}.c2{top:34%;width:36vw;animation-duration:190s;animation-delay:-120s;margin-top:0}.c3{top:62%;width:22vw;animation-duration:130s;animation-delay:-70s}.c4{top:80%;width:40vw;animation-duration:210s;animation-delay:-20s}.c5{top:22%;width:16vw;animation-duration:110s;animation-delay:-95s}
+.c1{top:10%;width:17vw;animation-duration:150s;animation-delay:-40s}.c2{top:34%;width:23vw;animation-duration:190s;animation-delay:-120s;margin-top:0}.c3{top:62%;width:15vw;animation-duration:130s;animation-delay:-70s}.c4{top:80%;width:26vw;animation-duration:210s;animation-delay:-20s}.c5{top:22%;width:11vw;animation-duration:110s;animation-delay:-95s}
 .cloud svg{filter:drop-shadow(0 12px 18px rgba(20,40,80,.08))}
 @keyframes drift{from{margin-left:-45vw}to{margin-left:110vw}}
 .plane{position:absolute;left:0;top:0;width:clamp(70px,8vw,130px);opacity:0;color:#fff;animation:fly 46s linear infinite;will-change:transform}
@@ -168,7 +168,7 @@ html{background:#a8d2f5}
 <nav class="nav"><b>MG</b><a href="#s-numbers">Numbers</a><a href="#s-tools">Tools</a><a href="#s-work">Work</a><a href="#s-xp">Track</a><a class="cta" href="#s-contact">Contact</a></nav>
 <div class="read" id="read"><span id="rname"><b>01</b> / 08 · Intro</span><i id="rbar"></i></div>
 
-<section class="scene hero" id="s-hero" style="height:210vh" data-bg="#a8d2f5" data-theme="l" data-photo="w9" data-pa=".2" data-cl="1" data-pl="1" data-shape="0" data-name="Intro">
+<section class="scene hero" id="s-hero" style="height:210vh" data-bg="#a8d2f5" data-theme="l" data-photo="w9" data-pa=".15" data-cl="1" data-pl="1" data-shape="0" data-name="Intro">
  <div class="stage">
   <div class="kick" data-in="-1" data-out=".8">Dubai, UAE · Senior Executive, Studio Retouching</div>
   <h1 class="hname" id="hname"><span><em class="o">Mohamed</em></span><span><em>Ghanem</em></span></h1>
@@ -277,7 +277,7 @@ onFrame(function(){
   root.setProperty('--card',rgba(mix(ta.card,tb.card,t)));root.setProperty('--line',rgba(mix(ta.line,tb.line,t)));
   for(var id in phEl){var w=0;if(a.dataset.photo===id)w+=(1-t)*+a.dataset.pa;if(b!==a&&b.dataset.photo===id)w+=t*+b.dataset.pa;phEl[id].style.opacity=MOBILE?w*.7:w}
   var cl=lerp(+a.dataset.cl,+b.dataset.cl,t),pl=lerp(+a.dataset.pl,+b.dataset.pl,t),dark=lerp(a.dataset.theme==='d'?1:0,b.dataset.theme==='d'?1:0,t);
-  fxClouds.forEach(function(c,n){c.style.opacity=cl*(dark>.5?.26:.72);c.style.transform='translate3d(0,'+(-scrollY*(.02+n*.012))+'px,0)'});
+  fxClouds.forEach(function(c,n){c.style.opacity=cl*(dark>.5?.18:.42);c.style.transform='translate3d(0,'+(-scrollY*(.02+n*.012))+'px,0)'});
   planeEl.style.opacity=pl;
   var idx=(t>.5&&b!==a)?i+1:i; if(window._lastIdx!==idx){window._lastIdx=idx; $('rname').innerHTML='<b>'+('0'+(idx+1)).slice(-2)+'</b> / 08 · '+S[idx].dataset.name;}
   $('rbar').style.setProperty('--w',(CORE.tot*100)+'%');
