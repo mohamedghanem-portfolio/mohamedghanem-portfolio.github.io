@@ -39,7 +39,7 @@ p.lead b{color:var(--ink);font-weight:700}
 .read i{display:block;width:90px;height:1px;background:var(--line);position:relative}.read i:after{content:'';position:absolute;left:0;top:0;height:1px;width:var(--w,0%);background:var(--acc)}
 /* hero */
 .hero .stage{justify-content:flex-end;padding-bottom:11dvh}
-.hname{font-family:var(--an);text-transform:uppercase;font-weight:400;font-size:clamp(78px,17vw,300px);line-height:.84;letter-spacing:-.005em;will-change:transform,opacity}
+.hname{font-family:var(--an);text-transform:uppercase;font-weight:400;font-size:clamp(70px,14.2vw,250px);line-height:.85;letter-spacing:-.005em;will-change:transform,opacity}
 .hname span{display:block;overflow:hidden;padding-top:.04em}
 .hname span>em{display:block;font-style:normal;transform:translateY(105%);transition:transform 1.2s cubic-bezier(.16,1,.3,1)}
 .ready .hname span>em{transform:none}.ready .hname span:nth-child(2)>em{transition-delay:.15s}
@@ -211,7 +211,7 @@ function mix(a,b,t){return [lerp(a[0],b[0],t),lerp(a[1],b[1],t),lerp(a[2],b[2],t
 function rgb(c){return 'rgb('+c.join(',')+')'}
 var root=document.documentElement.style, glEl=$('gl'), stEl=$('stars');
 var shapeNow=0, hubA=0;
-var SGL=[1,.55,.9,.28,.22,0,0,1]; // canvas strength per scene (mobile dims below)
+var SGL=[1,.55,.85,.28,.22,0,0,.6]; // canvas strength per scene (mobile dims below)
 onFrame(function(){
   var i=0; for(var k=0;k<S.length;k++){ if(S[k].getBoundingClientRect().top<=1) i=k; }
   var a=S[i], b=S[i+1], t=0;
@@ -274,7 +274,7 @@ document.querySelectorAll('.nav a').forEach(function(a){a.addEventListener('clic
  for(var i=0;i<N;i++){var q=Math.random(),c=q<.45?cA:q<.7?cB:q<.9?cC:cD;col[i*3]=c.r;col[i*3+1]=c.g;col[i*3+2]=c.b;k[i]=.02+Math.random()*.045}
  geo.setAttribute('position',new THREE.BufferAttribute(pos,3));geo.setAttribute('color',new THREE.BufferAttribute(col,3));
  var mat=new THREE.PointsMaterial({size:.085,map:tex,vertexColors:true,transparent:true,opacity:.85,blending:THREE.AdditiveBlending,depthWrite:false});
- var pts=new THREE.Points(geo,mat);pts.position.x=MOBILE?0:2.5;sc.add(pts);
+ var pts=new THREE.Points(geo,mat);pts.position.x=MOBILE?0:3.1;sc.add(pts);
  /* embers */
  var E=MOBILE?60:140,ep=new Float32Array(E*3),ev=[];for(var j=0;j<E;j++){ep[j*3]=r(26);ep[j*3+1]=r(16);ep[j*3+2]=r(14)-2;ev.push(.002+Math.random()*.006)}
  var eg=new THREE.BufferGeometry();eg.setAttribute('position',new THREE.BufferAttribute(ep,3));
@@ -287,7 +287,7 @@ document.querySelectorAll('.nav a').forEach(function(a){a.addEventListener('clic
   geo.attributes.position.needsUpdate=true;
   rot+=.0022+CORE.vel*.02;pts.rotation.y=rot;pts.rotation.x=Math.sin(t*.0003)*.15+CORE.tot*1.6;
   mx=lerp(mx,CORE.mx,.05);my=lerp(my,CORE.my,.05);cam.position.x=mx*1.1;cam.position.y=-my*.8;cam.lookAt(0,0,0);
-  var s=1+CORE.vel*.25;pts.scale.set(s,s,s);mat.size=.085*(1+CORE.vel*.5);
+  var s=.84*(1+CORE.vel*.25);pts.scale.set(s,s,s);mat.size=.085*(1+CORE.vel*.5);
   var ea=em.geometry.attributes.position.array;for(var j=0;j<E;j++){ea[j*3+1]+=ev[j]*(1+CORE.vel*8);if(ea[j*3+1]>8)ea[j*3+1]=-8}em.geometry.attributes.position.needsUpdate=true;
   ren.render(sc,cam)});
 })();
