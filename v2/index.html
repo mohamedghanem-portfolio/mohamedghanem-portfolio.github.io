@@ -206,7 +206,7 @@ body{background:#e6ddd2;font-family:'Figtree','Inter',sans-serif}
 #hero,#contact,#numbers{--bg:#0d0b0a;--bg2:#0d0b0a;--card:#17130f;--line:#2b2520;--ink:#f6f1ea;--dim:#b3a99d;--lime:#e8cdb5;background:#0d0b0a;color:var(--ink)}
 #hero,#contact{background:#0d0b0a}
 .h-title,h2.sec,#contact .big{font-weight:800;letter-spacing:-.02em}
-.h-title .l1,h2.sec em,#contact .big em{-webkit-text-stroke:1.4px currentColor}
+.h-title .l1,h2.sec em,#contact .big em{-webkit-text-stroke:1.4px var(--ink)}
 .kick{color:var(--lime)} .kick::before{background:var(--lime)}
 .ncard b,.mixtotal b{color:#e8cdb5}
 .mixwrap{background:#17130f}
@@ -233,12 +233,12 @@ body{background:#e6ddd2;font-family:'Figtree','Inter',sans-serif}
 .xp-row::before{border-color:#a8693a}
 .wmore{color:#14110f;border-bottom:1.5px solid #a8693a}
 /* Max-style tiles: soft radius, bottom gradient, small eyebrow + big name, slow zoom */
-#work .wgrid{grid-template-columns:repeat(4,1fr);gap:12px}
-.wcard{border-radius:18px;border:none;aspect-ratio:4/3}
+#work .wgrid{grid-template-columns:repeat(6,1fr);gap:12px}
+.wcard{border-radius:18px;border:none;aspect-ratio:1}
 .wcard img{transition:transform .8s cubic-bezier(.22,1,.36,1)}
-.wcard span{padding:18px 18px 14px;font-family:'Figtree',sans-serif;font-size:11px;letter-spacing:.14em;background:linear-gradient(transparent,rgba(20,12,6,.78));display:flex;flex-direction:column;gap:3px;text-transform:uppercase;font-weight:500;opacity:.92}
-.wcard span b{font-size:19px;letter-spacing:0;text-transform:none;font-weight:700}
-@media (max-width:820px){#work .wgrid{grid-template-columns:repeat(2,1fr)}}
+.wcard span{padding:14px 12px 11px;font-family:'Figtree',sans-serif;font-size:11px;letter-spacing:.14em;background:linear-gradient(transparent,rgba(20,12,6,.78));display:flex;flex-direction:column;gap:3px;text-transform:uppercase;font-weight:500;opacity:.92}
+.wcard span b{font-size:14px;letter-spacing:0;text-transform:none;font-weight:700}
+@media (max-width:820px){#work .wgrid{grid-template-columns:repeat(3,1fr)}}
 </style>
 </head>
 <body>
